@@ -11,7 +11,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           <div className="md:col-span-1.5 space-y-4">
             <div className="flex items-center gap-2.5">
-              <img src="/manus-storage/tkeesh-logo_539360b9.png" alt="شعار تكييش" className="w-11 h-11 object-contain" />
+              <img src="/manus-storage/tkeesh-logo-cloud_7c78ea33.png" alt="شعار تكييش" className="w-11 h-11 object-contain" />
               <div className="flex flex-col leading-none">
                 <span className="text-2xl font-bold text-white">تكييش</span>
                 <span className="text-xs text-white/60">نكيّشها لك</span>

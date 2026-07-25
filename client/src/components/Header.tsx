@@ -36,7 +36,7 @@ export default function Header() {
     >
       <div className="container flex items-center justify-between h-16 md:h-18">
         <Link href="/" className="flex items-center gap-3 shrink-0">
-          <img src="/manus-storage/tkeesh-logo_539360b9.png" alt="شعار تكييش" className="w-11 h-11 md:w-12 md:h-12 object-contain" />
+          <img src="/manus-storage/tkeesh-logo-cloud_7c78ea33.png" alt="شعار تكييش" className="w-11 h-11 md:w-12 md:h-12 object-contain" />
           <div className="flex flex-col leading-none gap-1">
             <span className="text-2xl md:text-[1.7rem] font-bold text-trust tracking-tight">
               تكييش<span className="text-cta">.</span>

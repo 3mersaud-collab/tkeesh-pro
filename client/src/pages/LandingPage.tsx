@@ -21,7 +21,7 @@ export default function LandingPage() {
       {/* هيدر مبسط بدون تنقل — نسبة انتباه 1:1 */}
       <header className="py-4 bg-white/80 backdrop-blur-md border-b border-border">
         <div className="container flex items-center justify-center gap-2.5">
-          <img src="/manus-storage/tkeesh-logo_539360b9.png" alt="شعار تكييش" className="w-10 h-10 object-contain" />
+          <img src="/manus-storage/tkeesh-logo-cloud_7c78ea33.png" alt="شعار تكييش" className="w-10 h-10 object-contain" />
           <div className="flex flex-col leading-none">
             <span className="text-xl font-bold text-trust">تكييش</span>
             <span className="text-[11px] text-muted-foreground font-medium">نكيّشها لك</span>
