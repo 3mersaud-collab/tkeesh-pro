@@ -21,7 +21,6 @@ import { cn } from "@/lib/utils";
 import {
   ArrowLeft,
   BadgeCheck,
-  ChevronDown,
   Clock,
   Crown,
   Eye,
@@ -99,81 +98,68 @@ export default function Home() {
       <Header />
       <FloatingWhatsApp />
 
-      {/* ===== Hero غير متماثل: نص يمين + حاسبة يسار ===== */}
+      {/* ===== Hero غير متماثل: سؤال + CTA يمين، الحاسبة بتفاصيلها يسار (مثل liilsol) ===== */}
       <section
-        className="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden px-4 pt-20 pb-16"
+        className="relative flex flex-col justify-center overflow-hidden px-0 pt-24 pb-14 lg:min-h-[100svh]"
         style={{
           background:
-            "linear-gradient(180deg, oklch(0.975 0.008 240) 0%, oklch(1 0 0) 100%)",
+            "linear-gradient(180deg, oklch(0.96 0.015 220) 0%, oklch(0.99 0.002 220) 100%)",
         }}
       >
         <img
           src="/manus-storage/tkeesh-pattern_cc634029.png"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover opacity-30 pointer-events-none"
+          className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none"
         />
-        <div className="relative text-center max-w-3xl mx-auto">
-          <span className="inline-flex items-center gap-2 bg-white border border-border rounded-full px-4 py-1.5 text-sm font-semibold text-trust shadow-sm mb-7">
-            <span className="relative w-2.5 h-2.5 rounded-full bg-cta pulse-dot" />
-            متاحين الآن — نرد خلال دقائق
-          </span>
-          <h1 className="text-[2.5rem] leading-[1.18] md:text-6xl md:leading-[1.15] font-bold text-trust mb-6">
-            محتاج سيولة اليوم؟
-            <br />
-            <span className="text-cta">رصيدك في التقسيط</span>
-            <br />
-            يتحوّل كاش خلال ساعة
-          </h1>
-          <p className="text-lg md:text-xl text-foreground/65 leading-8 mb-10 max-w-xl mx-auto">
-            من تابي وتمارا ومدفوع وجميع تطبيقات التقسيط — بشفافية كاملة تعرف فيها كل ريال
-            وين راح <strong className="text-trust">قبل ما تلتزم بشيء</strong>.
-          </p>
-          <WhatsAppButton
-            message="السلام عليكم، أبي أكيّش"
-            tracking={{ location: "hero", page: "home" }}
-            size="lg"
-            className="text-lg md:text-xl px-10 md:px-14 py-6 shadow-[0_12px_40px_oklch(0.64_0.17_152/0.35)]"
-          >
-            كيّشها الآن — واتساب
-          </WhatsAppButton>
-          <p className="mt-5 text-sm text-foreground/55 font-medium">
-            نرد خلال دقائق · بدون دفع مقدم · التحويل خلال ساعة
-          </p>
-        </div>
-        <a
-          href="#calculator"
-          className="absolute bottom-5 inset-x-0 mx-auto w-fit flex flex-col items-center gap-1 text-trust/60 hover:text-trust transition-colors text-xs font-semibold"
-        >
-          احسب مبلغك بنفسك
-          <ChevronDown className="w-5 h-5 animate-bounce" />
-        </a>
-      </section>
-
-      {/* ===== قسم الحاسبة المستقل — فكرة واحدة: احسبها بنفسك ===== */}
-      <section id="calculator" className="py-16 md:py-24 bg-ice">
-        <div className="container">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-sm font-bold text-trust/70 tracking-wide">حاسبة السيولة</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-trust mt-2 mb-4">
-              احسبها بنفسك — قبل ما ترسل أي رسالة
-            </h2>
-            <p className="text-foreground/70 leading-7">
-              اختر التطبيق والمبلغ وعدد الدفعات، وشف بالضبط كم يوصل حسابك. نفس المعادلة
-              اللي نحسب فيها طلبك الحقيقي.
+        <div className="container relative grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          {/* النص + CTA */}
+          <div className="text-center lg:text-right order-1">
+            <span className="inline-flex items-center gap-2 bg-white border border-border rounded-full px-4 py-1.5 text-sm font-semibold text-primary shadow-sm mb-6">
+              <span className="relative w-2.5 h-2.5 rounded-full bg-cta pulse-dot" />
+              متاحين الآن — نرد خلال دقائق
+            </span>
+            <h1 className="text-[2.2rem] leading-[1.2] md:text-5xl md:leading-[1.18] font-bold text-foreground mb-5">
+              محتاج سيولة اليوم؟
+              <br />
+              <span className="text-primary">رصيدك في التقسيط</span>
+              <br />
+              يتحوّل كاش خلال ساعة
+            </h1>
+            <p className="text-base md:text-lg text-foreground/65 leading-8 mb-8 max-w-xl mx-auto lg:mx-0">
+              من تابي وتمارا ومدفوع وجميع تطبيقات التقسيط — بشفافية كاملة تعرف فيها
+              كل ريال وين راح <strong className="text-primary">قبل ما تلتزم بشيء</strong>.
+            </p>
+            <WhatsAppButton
+              message="السلام عليكم، أبي أكيّش"
+              tracking={{ location: "hero", page: "home" }}
+              size="lg"
+              className="text-lg md:text-xl px-10 md:px-14 py-6 shadow-[0_12px_40px_oklch(0.72_0.19_152/0.35)]"
+            >
+              كيّشها الآن — واتساب
+            </WhatsAppButton>
+            <p className="mt-4 text-sm text-foreground/55 font-medium">
+              نرد خلال دقائق · بدون دفع مقدم · التحويل خلال ساعة
             </p>
           </div>
-          <div className="max-w-[560px] mx-auto">
-            <Calculator page="home" compact />
+          {/* الحاسبة الكاملة بتفاصيلها */}
+          <div className="order-2 w-full max-w-[560px] mx-auto lg:mx-0">
+            <Calculator page="home" />
           </div>
-          <div className="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-8">
+        </div>
+      </section>
+
+      {/* ===== شارات الثقة تحت الهيرو مباشرة ===== */}
+      <section id="calculator" className="py-8 bg-ice border-y border-border">
+        <div className="container">
+          <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
             {[
               { icon: Timer, text: "التحويل خلال ساعة" },
               { icon: ShieldCheck, text: "شراء حقيقي من متاجر معتمدة" },
               { icon: Eye, text: "شفافية كاملة بالأرقام" },
             ].map((t, i) => (
               <span key={i} className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-                <t.icon className="w-4.5 h-4.5 text-trust" />
+                <t.icon className="w-4.5 h-4.5 text-primary" />
                 {t.text}
               </span>
             ))}
