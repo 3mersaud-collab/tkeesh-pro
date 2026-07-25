@@ -1,7 +1,8 @@
 /*
  * تكييش — الصفحة الرئيسية (الثقة المصرفية الفاتحة)
- * الأساس العلمي: Hero غير متماثل مع الحاسبة كبطل ثانٍ (نمط F معكوس RTL)،
- * CTA أخضر واحد بارز (فون ريستورف + قانون هيك)، عناصر ثقة قرب كل CTA (Baymard)،
+ * الأساس العلمي: Hero أحادي التركيز — سؤال + CTA واتساب فقط (قانون هيك)،
+ * الحاسبة قسم مستقل بعده (فكرة واحدة لكل شاشة = تحميل معرفي أدنى)،
+ * CTA أخضر واحد بارز (فون ريستورف)، عناصر ثقة قرب كل CTA (Baymard)،
  * شرح كل ريال (شفافية = ثقة)، أسئلة شائعة تعالج الاعتراضات (تخفيض قلق المعاملة)
  */
 import Calculator from "@/components/Calculator";
@@ -20,6 +21,7 @@ import { cn } from "@/lib/utils";
 import {
   ArrowLeft,
   BadgeCheck,
+  ChevronDown,
   Clock,
   Crown,
   Eye,
@@ -99,7 +101,7 @@ export default function Home() {
 
       {/* ===== Hero غير متماثل: نص يمين + حاسبة يسار ===== */}
       <section
-        className="relative pt-28 md:pt-36 pb-16 md:pb-24 overflow-hidden"
+        className="relative min-h-[100svh] flex flex-col items-center justify-center overflow-hidden px-4 pt-20 pb-16"
         style={{
           background:
             "linear-gradient(180deg, oklch(0.975 0.008 240) 0%, oklch(1 0 0) 100%)",
@@ -109,73 +111,87 @@ export default function Home() {
           src="/manus-storage/tkeesh-pattern_cc634029.png"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none"
+          className="absolute inset-0 w-full h-full object-cover opacity-30 pointer-events-none"
         />
-        <div className="container relative grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-14 items-center">
-          <div className="order-1">
-            <span className="inline-flex items-center gap-2 bg-white border border-border rounded-full px-4 py-1.5 text-sm font-semibold text-trust shadow-sm mb-6">
-              <span className="relative w-2.5 h-2.5 rounded-full bg-cta pulse-dot" />
-              متاحين الآن — نرد خلال دقائق
-            </span>
-            <h1 className="text-4xl md:text-5xl xl:text-[3.4rem] font-bold text-trust leading-[1.2] mb-5">
-              محتاج سيولة اليوم؟
-              <br />
-              <span className="text-cta">رصيدك في التقسيط يتحوّل كاش</span>
-              <br />
-              خلال ساعة
-            </h1>
-            <p className="text-lg md:text-xl text-foreground/70 leading-8 mb-8 max-w-xl">
-              من تابي وتمارا ومدفوع وجميع تطبيقات التقسيط — احسبها الحين بالحاسبة وتعرف
-              بالضبط كم يوصل حسابك <strong className="text-trust">قبل ما ترسل أي رسالة</strong>.
-            </p>
-            <div className="flex flex-wrap items-center gap-4 mb-8">
-              <WhatsAppButton
-                message="السلام عليكم، أبي أكيّش"
-                tracking={{ location: "hero", page: "home" }}
-                size="lg"
-              >
-                ابدأ التكييش الآن — واتساب
-              </WhatsAppButton>
-              <Link
-                href="/calculator"
-                className="inline-flex items-center gap-2 text-trust font-semibold hover:gap-3 transition-all"
-              >
-                افتح الحاسبة الكاملة
-                <ArrowLeft className="w-4 h-4" />
-              </Link>
-            </div>
-            {/* عناصر الثقة قرب الـ CTA — Baymard */}
-            <div className="flex flex-wrap gap-x-6 gap-y-3">
-              {[
-                { icon: Timer, text: "التحويل خلال ساعة" },
-                { icon: ShieldCheck, text: "شراء حقيقي من متاجر معتمدة" },
-                { icon: Eye, text: "شفافية كاملة بالأرقام" },
-              ].map((t, i) => (
-                <span key={i} className="flex items-center gap-2 text-sm font-medium text-foreground/70">
-                  <t.icon className="w-4.5 h-4.5 text-trust" />
-                  {t.text}
-                </span>
-              ))}
-            </div>
-          </div>
+        <div className="relative text-center max-w-3xl mx-auto">
+          <span className="inline-flex items-center gap-2 bg-white border border-border rounded-full px-4 py-1.5 text-sm font-semibold text-trust shadow-sm mb-7">
+            <span className="relative w-2.5 h-2.5 rounded-full bg-cta pulse-dot" />
+            متاحين الآن — نرد خلال دقائق
+          </span>
+          <h1 className="text-[2.5rem] leading-[1.18] md:text-6xl md:leading-[1.15] font-bold text-trust mb-6">
+            محتاج سيولة اليوم؟
+            <br />
+            <span className="text-cta">رصيدك في التقسيط</span>
+            <br />
+            يتحوّل كاش خلال ساعة
+          </h1>
+          <p className="text-lg md:text-xl text-foreground/65 leading-8 mb-10 max-w-xl mx-auto">
+            من تابي وتمارا ومدفوع وجميع تطبيقات التقسيط — بشفافية كاملة تعرف فيها كل ريال
+            وين راح <strong className="text-trust">قبل ما تلتزم بشيء</strong>.
+          </p>
+          <WhatsAppButton
+            message="السلام عليكم، أبي أكيّش"
+            tracking={{ location: "hero", page: "home" }}
+            size="lg"
+            className="text-lg md:text-xl px-10 md:px-14 py-6 shadow-[0_12px_40px_oklch(0.64_0.17_152/0.35)]"
+          >
+            كيّشها الآن — واتساب
+          </WhatsAppButton>
+          <p className="mt-5 text-sm text-foreground/55 font-medium">
+            نرد خلال دقائق · بدون دفع مقدم · التحويل خلال ساعة
+          </p>
+        </div>
+        <a
+          href="#calculator"
+          className="absolute bottom-5 inset-x-0 mx-auto w-fit flex flex-col items-center gap-1 text-trust/60 hover:text-trust transition-colors text-xs font-semibold"
+        >
+          احسب مبلغك بنفسك
+          <ChevronDown className="w-5 h-5 animate-bounce" />
+        </a>
+      </section>
 
-          <div className="order-2 lg:max-w-[520px] w-full mx-auto">
+      {/* ===== قسم الحاسبة المستقل — فكرة واحدة: احسبها بنفسك ===== */}
+      <section id="calculator" className="py-16 md:py-24 bg-ice">
+        <div className="container">
+          <div className="text-center max-w-2xl mx-auto mb-10">
+            <span className="text-sm font-bold text-trust/70 tracking-wide">حاسبة السيولة</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-trust mt-2 mb-4">
+              احسبها بنفسك — قبل ما ترسل أي رسالة
+            </h2>
+            <p className="text-foreground/70 leading-7">
+              اختر التطبيق والمبلغ وعدد الدفعات، وشف بالضبط كم يوصل حسابك. نفس المعادلة
+              اللي نحسب فيها طلبك الحقيقي.
+            </p>
+          </div>
+          <div className="max-w-[560px] mx-auto">
             <Calculator page="home" compact />
+          </div>
+          <div className="flex flex-wrap justify-center gap-x-8 gap-y-3 mt-8">
+            {[
+              { icon: Timer, text: "التحويل خلال ساعة" },
+              { icon: ShieldCheck, text: "شراء حقيقي من متاجر معتمدة" },
+              { icon: Eye, text: "شفافية كاملة بالأرقام" },
+            ].map((t, i) => (
+              <span key={i} className="flex items-center gap-2 text-sm font-medium text-foreground/70">
+                <t.icon className="w-4.5 h-4.5 text-trust" />
+                {t.text}
+              </span>
+            ))}
           </div>
         </div>
       </section>
 
       {/* ===== شريط الأرقام ===== */}
       <section className="border-y border-border bg-white">
-        <div className="container py-8 grid grid-cols-3 gap-4 text-center">
+        <div className="container py-8 md:py-10 grid grid-cols-3 gap-3 md:gap-4 text-center">
           {[
             { num: "+5,000", label: "عملية تكييش ناجحة" },
             { num: "60 دقيقة", label: "متوسط وقت التحويل" },
             { num: "24/7", label: "متاحين طوال الأسبوع" },
           ].map((s, i) => (
             <div key={i}>
-              <p className="text-2xl md:text-3xl font-bold text-trust tabular-nums">{s.num}</p>
-              <p className="text-xs md:text-sm text-muted-foreground mt-1">{s.label}</p>
+              <p className="text-xl md:text-3xl font-bold text-trust tabular-nums">{s.num}</p>
+              <p className="text-[11px] md:text-sm text-muted-foreground mt-1 leading-4">{s.label}</p>
             </div>
           ))}
         </div>

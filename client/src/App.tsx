@@ -25,6 +25,7 @@ function Router() {
       <Route path={"/faq"} component={FaqPage} />
       <Route path={"/landing"} component={LandingPage} />
       <Route path={"/privacy"} component={PrivacyPage} />
+      <Route path={"/privacy-policy"} component={PrivacyPage} />
       <Route path={"/terms"} component={TermsPage} />
       <Route path={"/404"} component={NotFound} />
       <Route component={NotFound} />
