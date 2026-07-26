@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.tkeesh.me/</loc>
+    <loc>https://www.tkeesh.co/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/calculator</loc>
+    <loc>https://www.tkeesh.co/calculator</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/takyeesh-tabby</loc>
+    <loc>https://www.tkeesh.co/takyeesh-tabby</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/cash-tamara</loc>
+    <loc>https://www.tkeesh.co/cash-tamara</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/takyeesh-madfu</loc>
+    <loc>https://www.tkeesh.co/takyeesh-madfu</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/faq</loc>
+    <loc>https://www.tkeesh.co/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/landing</loc>
+    <loc>https://www.tkeesh.co/landing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/privacy</loc>
+    <loc>https://www.tkeesh.co/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.tkeesh.me/terms</loc>
+    <loc>https://www.tkeesh.co/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

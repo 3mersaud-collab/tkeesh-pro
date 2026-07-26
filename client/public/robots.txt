@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404
 
-Sitemap: https://www.tkeesh.me/sitemap.xml
+Sitemap: https://www.tkeesh.co/sitemap.xml
