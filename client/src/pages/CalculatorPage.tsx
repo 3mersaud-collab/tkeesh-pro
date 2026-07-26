@@ -45,6 +45,7 @@ export default function CalculatorPage() {
           src="/manus-storage/tkeesh-pattern_cc634029.png"
           alt=""
           aria-hidden="true"
+          loading="lazy"
           className="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none"
         />
         <div className="container relative grid lg:grid-cols-[1fr_1.1fr] gap-10 items-start">

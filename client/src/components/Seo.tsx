@@ -23,6 +23,9 @@ export default function Seo({ title, description, path, pageName, jsonLd }: SeoP
     if (ogDesc) ogDesc.setAttribute("content", description);
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute("content", `https://www.tkeesh.me${path}`);
+    // صفحة الهبوط الإعلانية لا تُفهرس (تكرار محتوى + مخصصة للحملات فقط)
+    const robots = document.querySelector('meta[name="robots"]');
+    if (robots) robots.setAttribute("content", path === "/landing" ? "noindex, follow" : "index, follow");
 
     trackPageView(pageName, path);
 
@@ -44,4 +47,3 @@ export default function Seo({ title, description, path, pageName, jsonLd }: SeoP
 
   return null;
 }
-

@@ -34,6 +34,7 @@ export default function LandingPage() {
           src="/manus-storage/tkeesh-pattern_cc634029.png"
           alt=""
           aria-hidden="true"
+          loading="lazy"
           className="absolute inset-0 w-full h-full object-cover opacity-40 pointer-events-none"
         />
         <div className="container relative py-10 md:py-16 max-w-xl mx-auto text-center">
@@ -87,4 +88,3 @@ export default function LandingPage() {
     </div>
   );
 }
-
