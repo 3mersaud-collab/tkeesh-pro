@@ -16,13 +16,13 @@ export default function Seo({ title, description, path, pageName, jsonLd }: SeoP
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute("content", description);
     const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) canonical.setAttribute("href", `https://www.tkeesh.me${path}`);
+    if (canonical) canonical.setAttribute("href", `https://www.tkeesh.co${path}`);
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute("content", title);
     const ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.setAttribute("content", description);
     const ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) ogUrl.setAttribute("content", `https://www.tkeesh.me${path}`);
+    if (ogUrl) ogUrl.setAttribute("content", `https://www.tkeesh.co${path}`);
     // صفحة الهبوط الإعلانية لا تُفهرس (تكرار محتوى + مخصصة للحملات فقط)
     const robots = document.querySelector('meta[name="robots"]');
     if (robots) robots.setAttribute("content", path === "/landing" ? "noindex, follow" : "index, follow");
