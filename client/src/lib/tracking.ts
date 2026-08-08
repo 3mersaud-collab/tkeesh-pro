@@ -19,7 +19,7 @@ declare global {
   }
 }
 
-export const WHATSAPP_NUMBER = "966590360039";
+export const WHATSAPP_NUMBER = "966503047304";
 
 export interface WhatsAppClickParams {
   /** موقع الزر في الصفحة: hero, calculator, navbar, footer, floating, service_cta, faq ... */
