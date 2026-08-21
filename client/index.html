@@ -25,28 +25,22 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0d9488" />
+    <meta name="author" content="تكييش — tkeesh.co" />
+    <meta name="copyright" content="© 2024-2026 تكييش. جميع الحقوق محفوظة." />
 
-    <!-- Fonts: IBM Plex Sans Arabic -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- Fonts: IBM Plex Sans Arabic (400+700 only, non-blocking) -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet" /></noscript>
 
-    <!-- Google Tag Manager -->
+    <!-- Google Tag Manager (deferred: loads after interaction or 3s) -->
     <script>
-      // dataLayer initialization — GTM container ID is configurable
       window.dataLayer = window.dataLayer || [];
-      window.TKEESH_GTM_ID = 'GTM-KD4J9R2P'; // حاوية Google Tag Manager الخاصة بتكييش
-      (function (w, d, s, l, i) {
-        if (!i || i.indexOf('XXXXXXX') !== -1) return; // لا يُحمَّل إلا بعد وضع المعرف الحقيقي
-        w[l] = w[l] || [];
-        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != 'dataLayer' ? '&l=' + l : '';
-        j.async = true;
-        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, 'script', 'dataLayer', window.TKEESH_GTM_ID);
+      window.TKEESH_GTM_ID = 'GTM-KD4J9R2P';
+      function __loadGTM(){if(window.__gtmL)return;window.__gtmL=1;var w=window,d=document,i=w.TKEESH_GTM_ID;if(!i||i.indexOf('XXXXXXX')!==-1)return;w.dataLayer.push({'gtm.start':+new Date(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(j);}
+      ['scroll','click','touchstart'].forEach(function(e){document.addEventListener(e,__loadGTM,{once:true,passive:true});});
+      setTimeout(__loadGTM,3000);
     </script>
     <!-- End Google Tag Manager -->
 
