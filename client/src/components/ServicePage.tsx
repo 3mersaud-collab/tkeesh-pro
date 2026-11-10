@@ -58,10 +58,10 @@ export default function ServicePage(p: ServicePageProps) {
       "@context": "https://schema.org",
       "@type": "Service",
       name: p.seoTitle,
-      provider: { "@id": "https://www.tkeesh.me/#org" },
+      provider: { "@id": "https://tkeesh.co/#org" },
       areaServed: "SA",
       description: p.seoDescription,
-      url: `https://www.tkeesh.me/${p.slug}`,
+      url: `https://tkeesh.co/${p.slug}`,
     },
     {
       "@context": "https://schema.org",
@@ -76,8 +76,8 @@ export default function ServicePage(p: ServicePageProps) {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "الرئيسية", item: "https://www.tkeesh.me/" },
-        { "@type": "ListItem", position: 2, name: p.appName, item: `https://www.tkeesh.me/${p.slug}` },
+        { "@type": "ListItem", position: 1, name: "الرئيسية", item: "https://tkeesh.co/" },
+        { "@type": "ListItem", position: 2, name: p.appName, item: `https://tkeesh.co/${p.slug}` },
       ],
     },
   ];

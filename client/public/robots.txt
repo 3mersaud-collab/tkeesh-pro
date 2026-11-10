@@ -26,4 +26,4 @@ Disallow: /
 User-agent: BLEXBot
 Disallow: /
 
-Sitemap: https://www.tkeesh.co/sitemap.xml
+Sitemap: https://tkeesh.co/sitemap.xml

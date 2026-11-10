@@ -21,7 +21,7 @@ const jsonLd = {
   applicationCategory: "FinanceApplication",
   operatingSystem: "Web",
   inLanguage: "ar",
-  url: "https://www.tkeesh.me/calculator",
+  url: "https://tkeesh.co/calculator",
   offers: { "@type": "Offer", price: "0", priceCurrency: "SAR" },
   description: "حاسبة تفاعلية مجانية تحسب الصافي المتوقع من تكييش رصيد تابي وتمارا ومدفوع قبل بدء العملية.",
 };
